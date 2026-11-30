@@ -208,14 +208,14 @@ CAN frames with ID of `007` and `009` are the ones sent from CANoe Desktop Editi
 
 The following tools are needed:
 * Visual Studio Code in Windows
-* An Ubuntu Virtual Machine with Docker running as a daemon (WSL2 is not compatible because it does not support SocketCAN by default)
-* *ms-vscode-remote.remote-ssh* Visual Studio Code Extension
+* An Ubuntu Virtual Machine or WSL2 distribution with Docker running as a daemon (WSL2 requires WSL kernel ``6.18.20.1`` or newer, as older kernels don't ship the ``vcan`` kernel module)
+* *ms-vscode-remote.remote-ssh* Visual Studio Code Extension (Virtual Machine) or *ms-vscode-remote.remote-wsl* Visual Studio Code Extension (WSL2)
 * *ms-vscode-remote.remote-containers* Visual Studio Code Extension
 
 ### Steps: 
-1- Clone the repo on your Virtual Machine (if you have not done that yet).
+1- Clone the repo on your Virtual Machine or WSL2 distribution (if you have not done that yet).
 
-2- Open the cloned folder remotely from an instance of Visual Studio Code via SSH (using the *ms-vscode-remote.remote-ssh* Visual Studio Code Extension).
+2- Open the cloned folder remotely from an instance of Visual Studio Code via SSH (using the *ms-vscode-remote.remote-ssh* Visual Studio Code Extension) or via WSL (using the *ms-vscode-remote.remote-wsl* Visual Studio Code Extension).
 
 3- A pop-up will appear and propose to open the project in a container.
 

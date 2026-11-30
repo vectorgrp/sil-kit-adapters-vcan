@@ -15,10 +15,10 @@ This repository contains instructions to build the adapter and set up a minimal 
 The main contents are working examples of necessary software to connect the running system to a SIL Kit environment,
 as well as complimentary demo applications for some communication to happen.
 
-Those instructions assume you use a Linux OS (or a virtual machine running a Linux image) for building and running the adapter and use ``bash`` as your interactive
+Those instructions assume you use a Linux OS (or a virtual machine running a Linux image, or WSL2) for building and running the adapter and use ``bash`` as your interactive
 shell. 
 
-**Note:** WSL/WSL2 are excluded from this context as their standard kernels don't support SocketCAN.   
+**Note:** WSL2 supports SocketCAN starting with WSL kernel ``6.18.20.1``, which ships the ``vcan`` kernel module. You can check your kernel version by running ``uname -r`` inside WSL and update it by running ``wsl --update`` in a Windows terminal. Older WSL2 kernels and WSL1 don't support SocketCAN.   
 
 ## a) Getting Started with self-built Adapter and Demos
 
