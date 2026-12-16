@@ -3,7 +3,7 @@
 [![SocialNetwork](https://img.shields.io/badge/vectorgrp%20LinkedIn®-rgb(0,113,176))](https://www.linkedin.com/company/vectorgrp/)\
 [![ReleaseBadge](https://img.shields.io/github/v/release/vectorgrp/sil-kit-adapters-vcan.svg)](https://github.com/vectorgrp/sil-kit-adapters-vcan/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/vectorgrp/sil-kit-adapters-vcan/blob/main/LICENSE)
-[![Linux Builds](https://github.com/vectorgrp/sil-kit-adapters-vcan/actions/workflows/build-linux-release.yml/badge.svg)](https://github.com/vectorgrp/sil-kit-adapters-vcan/actions/workflows/build-linux-release.yml)\
+[![Release](https://github.com/vectorgrp/sil-kit-adapters-vcan/actions/workflows/release.yaml/badge.svg)](https://github.com/vectorgrp/sil-kit-adapters-vcan/actions/workflows/release.yaml)\
 [![SIL Kit](https://img.shields.io/badge/SIL%20Kit-353b42?logo=github&logoColor=969da4)](https://github.com/vectorgrp/sil-kit)
 [![SocketCAN](https://img.shields.io/badge/SocketCAN-353b42?logo=linux)](https://docs.kernel.org/networking/can.html)
 
